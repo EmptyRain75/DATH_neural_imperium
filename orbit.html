@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050812">
+  <meta name="description" content="Planetary orbit and exploration interface for the Neural Imperium archive.">
+  <title>Planetary Orbit — NEURAL IMPERIUM</title>
+  <script>try { if (localStorage.getItem('neural_atlas_theme') === 'light') document.documentElement.classList.remove('dark'); } catch {}</script>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/imperium.css">
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js"}}</script>
+  <script type="module" src="assets/js/site.js"></script>
+  <script type="module" src="assets/js/orbit-page.js"></script>
+</head>
+<body class="orbit-page">
+  <header class="site-header imperial-header orbit-header">
+    <div class="nav-wrap">
+      <a class="brand imperial-brand" href="index.html"><span class="brand-dot"></span><span>NEURAL <b>IMPERIUM</b></span></a>
+      <nav class="nav-links"><a class="nav-link" href="index.html">Galaxy</a><a class="nav-link" href="graph.html">Star chart</a><span class="nav-divider"></span></nav>
+    </div>
+  </header>
+  <main class="orbit-main">
+    <section class="orbit-stage" aria-label="Planetary orbital view">
+      <canvas id="orbit-canvas" class="space-canvas" aria-label="Three-dimensional planet with an exploration spacecraft in orbit."></canvas>
+      <div class="orbit-vignette" aria-hidden="true"></div>
+      <div class="orbit-coordinate">PLANETARY ORBIT / <span data-orbit-designation>FND-01</span></div>
+      <div class="orbit-top-right"><span class="status-light"></span> VESSEL IN STABLE ORBIT</div>
+
+      <aside class="planet-dossier">
+        <p class="imperial-eyebrow">IMPERIAL ARCHIVE · DESTINATION DOSSIER</p>
+        <div class="dossier-code" data-orbit-family-code>SYS-01 / FND-01</div>
+        <h1 class="serif" data-orbit-title>Softmax</h1>
+        <p class="dossier-fullname" data-orbit-fullname>Softmax Regression</p>
+        <p class="dossier-description" data-orbit-description>Linear projection of raw features into normalized class probabilities.</p>
+        <div class="dossier-meta"><span data-orbit-domain>FOUNDATIONAL</span><i></i><span data-orbit-year>1959</span></div>
+        <div class="dossier-divider"></div>
+        <div class="orbit-destination-status"><span class="status-pulse"></span><span>DESTINATION ACQUIRED</span></div>
+        <button class="btn btn-primary imperial-primary land-button" type="button" data-land-button>LAND ON PLANET <span>↘</span></button>
+        <button class="depart-button" type="button" data-depart-button>← Return to galaxy</button>
+      </aside>
+
+      <div class="orbit-bottom-left"><span>IAS · WAYFARER</span><i></i><span>EXPLORATION CLASS</span><i></i><span>ORBITAL INSERTION COMPLETE</span></div>
+      <div class="orbit-bottom-right"><span>PLANETARY ROTATION</span><strong>0.055 RAD / SEC</strong><span>VESSEL ORBIT</span><strong>STABLE · AUTO-PILOT</strong></div>
+      <div class="arrival-overlay" data-arrival-overlay><div class="arrival-mark"></div><span>ESTABLISHING ORBITAL INSERTION</span></div>
+      <div class="landing-overlay" data-landing-overlay><div class="landing-ring"></div><span>INITIATING PLANETARY DESCENT</span></div>
+      <div class="departure-overlay" data-departure-overlay><div class="arrival-mark"></div><span>DEPARTING PLANETARY ORBIT</span></div>
+      <div class="scene-loading" data-scene-loading><span class="loading-orbit"></span><span>ACQUIRING DESTINATION</span></div>
+    </section>
+  </main>
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+</body>
+</html>

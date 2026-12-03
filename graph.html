@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050812">
+  <meta name="description" content="A navigable star chart of AI architecture families and their discovered worlds.">
+  <title>Star Chart — NEURAL IMPERIUM</title>
+  <script>try { if (localStorage.getItem('neural_atlas_theme') === 'light') document.documentElement.classList.remove('dark'); } catch {}</script>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="assets/css/site.css"><link rel="stylesheet" href="assets/css/imperium.css">
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js"}}</script>
+  <script type="module" src="assets/js/site.js"></script><script type="module" src="assets/js/star-chart.js"></script>
+</head>
+<body class="chart-page">
+  <header class="site-header imperial-header"><div class="nav-wrap"><a class="brand imperial-brand" href="index.html"><span class="brand-dot"></span><span>NEURAL <b>IMPERIUM</b></span></a><nav class="nav-links"><a class="nav-link" href="index.html">Galaxy</a><a class="nav-link" aria-current="page" href="graph.html">Star chart</a><span class="nav-divider"></span></nav></div></header>
+  <main class="chart-main">
+    <section class="chart-heading"><div><p class="imperial-eyebrow">IMPERIAL CARTOGRAPHY · CELESTIAL INDEX</p><h1 class="serif">The star chart.</h1><p>Three architectural families. Six catalogued worlds. Select any planet to plot a course and begin an expedition.</p></div><div class="chart-search-wrap"><label for="world-search">SEARCH ARCHIVE</label><input id="world-search" type="search" placeholder="Find a world…" autocomplete="off"><span>⌕</span></div></section>
+    <section class="chart-stage" aria-label="Interactive three-dimensional star chart"><canvas id="chart-canvas" class="space-canvas" aria-label="Three-dimensional star chart. Select a planet to travel to it."></canvas><div class="scene-label-root" data-scene-labels></div><div class="chart-stage-top"><span><i class="signal-dot"></i> CELESTIAL MODEL / LIVE</span><span>IAS · WAYFARER TRACKING</span></div><div class="scene-loading" data-scene-loading><span class="loading-orbit"></span><span>INITIALIZING STAR CHART</span></div><div class="travel-overlay" data-travel-overlay><div class="travel-streaks"></div><span>ENGAGING TRANSIT DRIVE</span></div></section>
+    <section class="chart-tools"><div class="chart-filters" role="group" aria-label="Filter star systems"><button type="button" data-family-filter="all" aria-pressed="true">All systems</button><button type="button" data-family-filter="foundation" aria-pressed="false">Foundations</button><button type="button" data-family-filter="convolution" aria-pressed="false">Convolution</button><button type="button" data-family-filter="transformer" aria-pressed="false">Transformers</button></div><p>HOVER TO IDENTIFY · SELECT TO TRAVEL</p></section>
+    <section class="chart-index" id="chart-index" aria-label="World index"></section>
+  </main>
+  <footer class="imperial-footer"><a class="brand imperial-brand" href="index.html"><span class="brand-dot"></span><span>NEURAL <b>IMPERIUM</b></span></a><span>IMPERIAL ARCHIVE / CARTOGRAPHY DIVISION</span><a href="index.html">Return to galaxy ↗</a></footer>
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+</body>
+</html>

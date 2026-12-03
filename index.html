@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050812">
+  <meta name="description" content="Neural Imperium — an interactive galactic archive of AI architectures.">
+  <title>NEURAL IMPERIUM — Imperial Architecture Archive</title>
+  <script>try { if (localStorage.getItem('neural_atlas_theme') === 'light') document.documentElement.classList.remove('dark'); } catch {}</script>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/imperium.css">
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js"}}</script>
+  <script type="module" src="assets/js/site.js"></script>
+  <script type="module" src="assets/js/galaxy-page.js"></script>
+</head>
+<body class="imperium-page">
+  <header class="site-header imperial-header">
+    <div class="nav-wrap">
+      <a class="brand imperial-brand" href="index.html"><span class="brand-dot"></span><span>NEURAL <b>IMPERIUM</b></span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a class="nav-link" aria-current="page" href="index.html">Galaxy</a>
+        <a class="nav-link" href="graph.html">Star chart</a>
+        <a class="nav-link" href="#archive">Archive</a>
+        <span class="nav-divider" aria-hidden="true"></span>
+        
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="galaxy-hero" aria-label="Imperial galaxy map">
+      <div class="galaxy-backdrop" aria-hidden="true"></div>
+      <canvas id="galaxy-canvas" class="space-canvas" aria-label="Interactive 3D star map containing three architecture families and six model planets. Select a planet to travel there."></canvas>
+      <div class="galaxy-vignette" aria-hidden="true"></div>
+      <div class="scene-label-root" data-scene-labels aria-hidden="false"></div>
+
+      <div class="galaxy-copy">
+        <p class="imperial-eyebrow"><span class="signal-dot"></span> IMPERIAL ARCHIVE · DEEP LEARNING DIVISION</p>
+        <h1 class="imperial-title">A universe of<br><em>intelligence.</em></h1>
+        <p class="galaxy-intro">Across the known systems, architectures emerge as worlds of their own. Chart the lineages, select a destination, and explore the mechanisms beneath each surface.</p>
+        <div class="galaxy-actions">
+          <a class="btn btn-primary imperial-primary" href="#archive">Browse discovered worlds <span>↓</span></a>
+          <a class="text-action" href="graph.html">Open star chart <span>↗</span></a>
+        </div>
+        <div class="imperial-stats">
+          <div><strong>03</strong><span>Star systems</span></div>
+          <i></i>
+          <div><strong>06</strong><span>Discovered worlds</span></div>
+          <i></i>
+          <div><strong>∞</strong><span>Frontier ahead</span></div>
+        </div>
+      </div>
+
+      <div class="galaxy-topline"><span><i></i> GALACTIC CARTOGRAPHY / 01</span><span>SECTOR 07 · LOCAL GROUP</span></div>
+      <div class="galaxy-bottom-hud">
+        <div class="hud-readout"><span class="hud-label">VESSEL</span><strong>IAS · WAYFARER</strong><small>EXPLORATION CLASS / ACTIVE</small></div>
+        <div class="hud-readout"><span class="hud-label">NAVIGATION</span><strong>3 SYSTEMS IN RANGE</strong><small>SELECT A WORLD TO INITIATE TRAVEL</small></div>
+        <div class="hud-right"><span class="hud-label">MAP SCALE</span><strong>1 : 0.82 AU</strong><small>LIVE CELESTIAL MODEL</small></div>
+      </div>
+      <div class="scene-loading" data-scene-loading><span class="loading-orbit"></span><span>INITIALIZING CELESTIAL NAVIGATION</span></div>
+      <div class="travel-overlay" data-travel-overlay aria-hidden="true"><div class="travel-streaks"></div><span>ENGAGING TRANSIT DRIVE</span></div>
+    </section>
+
+    <section class="archive-section" id="archive">
+      <div class="archive-heading">
+        <div><p class="imperial-eyebrow">EXPEDITION REGISTER / 001—003</p><h2 class="serif">The known systems.</h2></div>
+        <p>Three architectural families have been charted. Select a world to plot a course; the research archive awaits on the surface.</p>
+      </div>
+      <div class="system-grid" id="system-grid"></div>
+      <div class="archive-footnote"><span>UNMAPPED TERRITORIES REMAIN</span><span>ARCHIVE SYNCHRONIZED · 06 WORLDS CATALOGUED</span></div>
+    </section>
+  </main>
+
+  <footer class="imperial-footer"><a class="brand imperial-brand" href="index.html"><span class="brand-dot"></span><span>NEURAL <b>IMPERIUM</b></span></a><span>AN INTERACTIVE ARCHIVE OF LEARNED AI ARCHITECTURES</span><a href="graph.html">View star chart ↗</a></footer>
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+</body>
+</html>
